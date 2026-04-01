@@ -23,7 +23,6 @@ To learn more about specific features, please visit the following pages:
 * [[Media and Asset Previews]]: Information on supported image, audio, and video formats.
 * [[Manifest Inspector]]: Understanding extension permissions and configuration.
 * [[Export and Statistics]]: How to analyze package composition and export files.
-* [[Supported Formats]]: A full list of recognized file extensions and package types.
 
 ## For Developers
 
